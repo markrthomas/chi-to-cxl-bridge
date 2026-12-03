@@ -56,3 +56,5 @@ build/waves/
 /docker/last-run-metrics.json
 /verification/random/build/
 /verification/random/__pycache__/
+/metrics/_capture/
+/.railway-import/
