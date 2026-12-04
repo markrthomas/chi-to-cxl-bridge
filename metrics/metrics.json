@@ -1,0 +1,20 @@
+{
+  "title": "CHI to CXL Bridge",
+  "rtl": {
+    "dir": "src",
+    "top": "chi_to_cxl_bridge"
+  },
+  "auto": {
+    "design": true,
+    "formal": true,
+    "junit": true,
+    "lcov": true,
+    "resource": true,
+    "swarm": true
+  },
+  "tests": [],
+  "extract": [],
+  "json": [],
+  "estimates": [],
+  "gaps": []
+}
